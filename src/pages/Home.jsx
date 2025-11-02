@@ -106,7 +106,7 @@ function Home() {
               </div>
               <div className="col-md-6">
                 <div className="news-img">
-                  <img src="./public/images/image-news.jpg" alt="" />
+                  <img src="./images/image-news.jpg" alt="" />
                 </div>
               </div>
             </div>
@@ -116,14 +116,14 @@ function Home() {
 
       <div className="markets">
         <div className="blur-layer">
-          <img src="./public/images/background-bg.jpg" alt="" />
+          <img src="./images/background-bg.jpg" alt="" />
         </div>
 
         <div className="container markets-nav">
           <div className="row ">
             <div className="col-md-6 ">
               <img
-                src="./public/images/chart.png"
+                src="./images/chart.png"
                 style={{ width: "100px" }}
                 alt=""
               />
@@ -142,7 +142,7 @@ function Home() {
             </div>
             <div className="col-md-6 ">
               <img
-                src="/public/images/mockup.png"
+                src="/images/mockup.png"
                 alt=""
                 className="img-fluid"
               />
