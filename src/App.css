@@ -1,0 +1,159 @@
+:root {
+  --gold-color: #ee9b00;
+}
+
+.navbar {
+  padding: 0 !important;
+}
+
+.nav-link {
+  font-size: large;
+  margin: 1rem;
+  text-decoration: none;
+  transition: color 0.4s ease;
+}
+
+.nav-link:hover {
+  color: gold;
+}
+
+.navbar-brand {
+  padding: 0 !important;
+  font-size: x-large;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.logo {
+  width: 150px;
+}
+.Table {
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 8px 20px;
+  border-radius: 8px;
+  background-color: #fff;
+  overflow: hidden;
+  margin: 2rem 7rem;
+}
+
+.Table th {
+  padding: 1rem;
+  border-top: 1px solid #ddd;
+  text-align: center;
+  font-weight: 600;
+  color: #333;
+}
+
+.Table td {
+  padding: 1rem;
+  text-align: center;
+  border-top: 1px solid #ddd;
+}
+
+.Table tr:hover {
+  background-color: #f3f3f3;
+  transition: background-color 0.3s ease;
+}
+
+.table-wrapper {
+  background: rgba(159, 159, 159, 0.086);
+}
+
+.calculator-title {
+  color: var(--gold-color);
+}
+
+.number {
+  outline: none;
+  border: none;
+  border-bottom: 1px solid rgb(207, 206, 206);
+  background: transparent;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.currency-select {
+  width: 150px;
+  margin: 20px 30px;
+  border: none;
+  outline: none;
+  background: transparent;
+  border-bottom: 1px solid rgb(207, 206, 206);
+}
+
+.news-header{
+  width: 100%;
+  height: 100%;
+}
+.header-items{
+  position: relative;
+  top: 10%;
+  left: 5%;
+}
+.news-img{
+  width: 100%;
+  background-color: #fff;
+  z-index: 1000;
+}
+.news img{
+  width: 80%;
+  object-fit:fill ;
+}
+.markets {
+  position: relative;
+  height: 100vh;
+  background-color: #0a0a0a;
+  overflow: hidden;
+  margin-bottom: 0;
+  opacity: 0.9;
+  color: #fff;
+}
+
+.blur-layer {
+  position: absolute;
+  inset: 0;
+  filter: blur(30px);
+  z-index: 0;
+}
+
+.blur-layer img {
+  width: 100%;
+  object-fit: cover;
+}
+.markets-nav {
+  position: relative;
+  z-index: 1; 
+  top: 20%;
+  color: white;
+}
+
+.footer {
+  height: 350px;
+  color: #fff;
+  display: flex;
+}
+
+.footer-links {
+  position: absolute;
+  left: 10%;
+  margin-top: 5rem;
+}
+
+.footer-link {
+  margin: 5px;
+}
+.footer-logo {
+  position: absolute;
+  margin-top: 2rem;
+  left: 10%;
+  color: var(--gold-color);
+}
+
+.rights {
+  position: absolute;
+  margin-top: 21%;
+  left: 40%;
+}
